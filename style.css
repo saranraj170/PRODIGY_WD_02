@@ -16,12 +16,16 @@ body{
 }
 
 .container{
+    display: flex;
     background:#215E61;
     padding:30px;
     border-radius:15px;
     text-align:center;
     width:400px;
     box-shadow:0 0 15px rgba(0,0,0,0.3);
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
 }
 
 #display{
@@ -62,4 +66,16 @@ button:hover{
     margin:8px 0;
     padding:8px;
     border-radius:5px;
+}
+
+
+@media  screen and (max-width:480px) {
+
+    .container{
+        width: 280px;
+    }
+    
+    .buttons{
+        width: 250px
+    }
 }
